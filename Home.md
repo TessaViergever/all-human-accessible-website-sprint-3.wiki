@@ -1,7 +1,7 @@
 _Aanpak_<br>
 <br>
-_...Fork✔ en Clone deze leertaak_ -> navragen clonen?<br>
-_...Kopieer de code van de user story waar je aan hebt gewerkt naar deze leertaak_<br>
+_✔Fork en Clone deze leertaak_<br>
+_✔Kopieer de code van de user story waar je aan hebt gewerkt naar deze leertaak_<br>
 _...Schrijf de user story waar jij aan gaat werken in de Readme van deze leertaak, dit is wat je gaat ontwerpen, maken en testen_<br>
 _...Verwerk de feedback die je bij de Sprint Review van de vorige sprint hebt gekregen_<br> 
 _...Voer verschillende toegankelijkheid tests uit op de bestaande code en verbeter de problemen_<br>
