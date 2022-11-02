@@ -2,12 +2,17 @@ _Aanpak_<br>
 <br>
 _✔Fork en Clone deze leertaak_<br>
 _✔Kopieer de code van de user story waar je aan hebt gewerkt naar deze leertaak_<br>
-_...Schrijf de user story waar jij aan gaat werken in de Readme van deze leertaak, dit is wat je gaat ontwerpen, maken en testen_<br>
+_...Schrijf de user story waar jij aan gaat werken in de Readme van deze leertaak, dit is wat je gaat ontwerpen, maken en testen_ <br>
+-> userstory uit sprint 2?<br>
 _...Verwerk de feedback die je bij de Sprint Review van de vorige sprint hebt gekregen_<br> 
+-> niet echt feedback om te verwerken. Vrijdag (eind sprint om verbeterpunten vragen)<br>
 _...Voer verschillende toegankelijkheid tests uit op de bestaande code en verbeter de problemen_<br>
+-> ✔lighthouse
+-> handmatig (tab, screenreader, interactieve elementen, headings & landmarks)<br>
 _...Ga verder met uitwerken van de user story en gebruik daarbij de A11Y checklist_<br>
 _...Documenteer je proces a.h.v de development life cycle_<br>
-_...En schrijf een goede readme_
+_...En schrijf een goede readme_<br>
+-> moet dit een andere readme zijn dan sprint 2?
 
 _Deze opdracht is done als:_
 
@@ -28,6 +33,8 @@ Gevonden problemen Lighthouse test<br>
 
 Handmatige tests accessibility
 
-
+- Tab test
+- Screenreader test
+- Test interactive elements, headings en landmarks
 
 
