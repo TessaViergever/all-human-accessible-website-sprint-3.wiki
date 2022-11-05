@@ -16,10 +16,10 @@ _...En schrijf een goede readme_<br>
 
 _Deze opdracht is done als:_
 
- _...Je hebt een Lighthouse test gedaan✔ en gevonden problemen verholpen_<br>
+ _✔Je hebt een Lighthouse test gedaan en gevonden problemen verholpen_<br>
  _...Je hebt een een serie handmatige tests gedaan en gevonden problemen verholpen_<br>
  _...Je hebt je werk gedocumenteerd in de Readme en Wiki_<br>
- _...de website staat op Github en heeft een live url_
+ _✔de website staat op Github en heeft een live url_
 
 
 Feedback opdrachtgever vorige sprint<br> 
@@ -30,11 +30,17 @@ Lighthouse test
 
 Gevonden problemen Lighthouse test<br>
 ![plantswap-1nov22-lighthouse-test-verbeterpunt-alt-attribute](https://user-images.githubusercontent.com/112861180/199471306-2a0b15d2-7fc2-4bbd-9f39-961772a63b0d.png)
+<br>
+Het gevonden probleem was een ontbrekend alt attribuut in de logo img. Ik heb deze toegevoegd in de HTML en daarmee het probleem opgelost.
+`            <img src="./assets/plantswap-buurtcampus-oost-logo.svg" alt="logo project plantswap van buurtcampus oost">
+`
 
 Handmatige tests accessibility
 
-- Tab test
+- Tab test: door de livepage getabd. Hierbij viel me op dat ik slechts twee tabbare elementen op mijn pagina heb (twee buttons).
 - Screenreader test
-- Test interactive elements, headings en landmarks
+- Test interactive elements (buttons, links etc):
+- ✔headings: h1 & h2 gebruikt voor logische opbouw document
+- landmarks 
 
 
