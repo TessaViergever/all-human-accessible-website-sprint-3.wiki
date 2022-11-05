@@ -6,7 +6,7 @@ _✔Schrijf de user story waar jij aan gaat werken in de Readme van deze leertaa
 _✔Verwerk de feedback die je bij de Sprint Review van de vorige sprint hebt gekregen_<br> 
 _...Voer verschillende toegankelijkheid tests uit op de bestaande code en verbeter de problemen_<br>
 -> lighthouse✔<br>
--> handmatig (tab✔, screenreader, interactieve elementen, headings & landmarks)<br>
+-> handmatig (tab✔, screenreader, interactieve elementen, headings✔ & landmarks)<br>
 _✔Ga verder met uitwerken van de user story en gebruik daarbij de A11Y checklist_ -> in sprint 4 mee verder, nog niet af<br>
 _...Documenteer je proces a.h.v de development life cycle_<br>
 _...En schrijf een goede readme_<br>
